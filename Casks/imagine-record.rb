@@ -1,6 +1,4 @@
 cask "imagine-record" do
-  arch arm: "arm64"
-
   version "1.0.0"
   sha256 "be61842e6718dadfa42bbefeae8609e36bfdf2eb5ba688b548547cb335a6ae2a"
 
@@ -10,7 +8,7 @@ cask "imagine-record" do
   homepage "https://github.com/anusheel/record"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Imagine Record.app"
 
