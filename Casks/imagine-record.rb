@@ -1,6 +1,6 @@
 cask "imagine-record" do
   version "1.0.0"
-  sha256 "be61842e6718dadfa42bbefeae8609e36bfdf2eb5ba688b548547cb335a6ae2a"
+  sha256 "42c568d6cfe89e65983e7abb483788356cfc194fe504f0bf2ad5b4e419c64507"
 
   url "https://github.com/anusheel/record/releases/download/v#{version}/Imagine-Record-macOS.dmg"
   name "Imagine Record"
